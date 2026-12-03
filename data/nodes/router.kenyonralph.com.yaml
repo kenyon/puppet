@@ -119,7 +119,7 @@ systemd::networks:
 
       # Driveway Tesla Wall Connector
       [DHCPServerStaticLease]
-      MACAddress=54:f8:f0:21:0c:c6
+      MACAddress=90:e6:43:5b:51:c9
       Address=10.0.0.171
 
       [DHCPv6PrefixDelegation]
