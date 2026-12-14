@@ -29,8 +29,10 @@ class profile::kenyon (
       'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEtv57CE3/lwNQquNFaKnGtAWCukiTzjS9HS5zZecf9x kenyon@iMac2',
       'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDw7d1d4Lhxz7wv02IEUr8ssmc/BvCVEIzFgPko7haXx kenyon@stinkbook.local',
       'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOngf+NPCrcsHcmmqqmGQss1TrZS0VCue5KsXradcIqc ed25519-key-20210606-krPhoneSE-Shelly',
+      'ecdsa-sha2-nistp521 AAAAE2VjZHNhLXNoYTItbmlzdHA1MjEAAAAIbmlzdHA1MjEAAACFBADCb0qYAN831syzOgRHu4zTZmuDi849yQWfz5bKjO/l0tqbqjMepAotQcoSQk99p8cQYFu62JntXctx5aHMo6SS2AGJU2x1p4ckzFGK7odNIWGBv0plWpVCaKBikizqJNRCTnP+MapBopGrTlE9GX2qSaB2zMde/zb44GSfzfgVLDkv8Q== ecdsa-key-20261214',
       'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAII4dqbnK4NXF72lVF7wScUpGhtCfdidW6RtvXikTdBiP ed25519-key-20200720',
       'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICym4kLheyoo/sKjG3MscG0UKFTti1c3o3Zz5tgbL2N8 kralph@KRALPH',
+      'ecdsa-sha2-nistp521 AAAAE2VjZHNhLXNoYTItbmlzdHA1MjEAAAAIbmlzdHA1MjEAAACFBAG4nde2H1S72LNvK6a8AxfDufmwan3jDqWIxR2hGwtvqvpz7CeNkpDcJIWXIkV4lAeH7SjsY9nojhLgycapXfXT6gHLGPBb4IKHv8AXT9JLrjKd4CkSCVEgksMHpmL+1nnhBpjRoAHAzNJEdmxyJTJCoAuSDvMMo1+mElEPzFXY4DhKMw== kralph@KRALPH',
       'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJUsK6xdkpeKqewTcSEsAJpwQdII2AnDZEAvLQozS+Rq krPhone14-Termius',
       'ecdsa-sha2-nistp521 AAAAE2VjZHNhLXNoYTItbmlzdHA1MjEAAAAIbmlzdHA1MjEAAACFBAB2HXXNWeni23BZAKu4fXvaCTrSoYk0Z63BAn1HyV7x65M7lafJXE8AJ56qoqzXYTWYT9WAMJDHtXzEiAPkqIGltwHGBbEQyU0Ho48MjoCFt5y1pn2+YW+cx42U/IPaawDyXG2ybqyGkKUwTvXazwORu6uq+qwnyZiuNpGaXNmNgvQV6Q== kenyon@iMac2.local',
       # Need https://github.com/puppetlabs/puppetlabs-sshkeys_core/pull/121
