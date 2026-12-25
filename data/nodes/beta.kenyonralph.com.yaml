@@ -103,6 +103,8 @@ munin::master::node_definitions:
   upstairsap.leafwood.kenyonralph.com:
     address: hydrogen.kenyonralph.com
 
+munin::node::address: ':::1'
+
 munin::node::plugins:
   fw_conntrack:
     ensure: absent
