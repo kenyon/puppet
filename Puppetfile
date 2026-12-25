@@ -23,12 +23,9 @@ mod 'puppetlabs-accounts', :latest
 mod 'puppetlabs-apache', :latest
 mod 'puppetlabs-apt', :latest
 mod 'puppetlabs-concat', :latest
-mod 'puppetlabs-facts', :latest
-mod 'puppetlabs-firewall', :latest
 mod 'puppetlabs-inifile', :latest
 mod 'puppetlabs-mailalias_core', :latest
 mod 'puppetlabs-postgresql', :latest
-mod 'puppetlabs-puppetserver_gem', :latest
 mod 'puppetlabs-stdlib', :latest
 mod 'puppetlabs-vcsrepo', :latest
 mod 'saz-ssh', :latest
