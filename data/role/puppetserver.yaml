@@ -37,6 +37,7 @@ puppet::server::package: openvox-server
 puppet::server::puppetdb::server: "%{trusted.certname}"
 
 # theforeman-puppet manages the puppetserver service
+openvoxdb::manage_firewall: false
 openvoxdb::master::config::create_puppet_service_resource: false
 openvoxdb::postgres_version: "18"
 
